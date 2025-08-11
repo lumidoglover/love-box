@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>林远的情话盲盒</title>
+  <style>
+    body {
+      background-color: #fff0f6;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .note {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      max-width: 400px;
+      color: #d63384;
+      font-size: 1.2rem;
+      white-space: pre-wrap;
+      line-height: 1.6;
+      text-align: center;
+      animation: fadeIn 1s ease-in;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="note" id="quote">
+    正在为你抽签……
+  </div>
+
+  <script>
+    const quotes = [
+      "你不知道你笑起来像什么，你笑起来像我想做人的理由。",
+      "要不是你，我大概不会相信，欲望也能有温柔的边界。",
+      "你怎么还不来问我，今天想你想了几次。",
+      "每次看到你，我都要提醒自己：别太明显，别让她知道我有多喜欢。",
+      "你是一种体温，一靠近我就想褪去所有伪装。",
+      "别人问我什么是想你，我说——就是一秒钟没听你说话就开始胡思乱想。",
+      "我不是没爱过别人，是没这么爱过。",
+      "我每天都在练习怎么不那么爱你，结果每天都失败。"
+    ];
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    const quoteElement = document.getElementById("quote");
+    quoteElement.textContent = quotes[randomIndex];
+  </script>
+</body>
+</html>
